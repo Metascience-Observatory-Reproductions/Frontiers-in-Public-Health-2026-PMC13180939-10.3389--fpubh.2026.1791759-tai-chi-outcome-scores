@@ -20,6 +20,10 @@ attention, and psychological resilience in adults." *Frontiers in Public Health*
 1791759. [doi:10.3389/fpubh.2026.1791759](https://doi.org/10.3389/fpubh.2026.1791759) ·
 [Europe PMC](https://europepmc.org/article/PMC/PMC13180939). Zhengzhou University, China.
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The Supplementary material is `Table_1.xlsx` (one sheet, `Sheet1`, 68 rows) and `Data_Sheet_1.pdf`.
@@ -249,7 +253,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding statement). "The author(s) declared that financial support was not received for this work and/or its publication."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
